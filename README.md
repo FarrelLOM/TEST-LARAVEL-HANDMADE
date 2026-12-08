@@ -7,7 +7,7 @@ Struktur:
 - `frontend/`     : `index.html` (Bootstrap + jQuery AJAX)
 
 ## Cara menjalankan
-1. Jalankan `database.sql` di database MySQL, pastikan database bisa diakses public online.
+1. Jalankan `database.sql` di database MySQL, untuk membuat struktur lengkap tabel database sesuai ketentuan gambar diagram soal. Pastikan database bisa diakses public online.
 2. Isi `backend/.env` semua variabel key dengan koneksi ke database MySQL.
    Kalau penyedia database memberi file sertifikat CA, taruh di folder `backend` lalu isi `DB_SSL_CA=namafile.pem` (optional).
 3. Di terminal (folder backend):
