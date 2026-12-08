@@ -1,3 +1,4 @@
 *.log
 backend/.env
 backend/vendor
+aiven-ca.pem
