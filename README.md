@@ -1,5 +1,5 @@
 # Aplikasi Pembentukan Tim Pegawai - RSUD Cengkareng (TEST LARAVEL HANDMADE)
-
+https://test-laravel-handmade-vercel-fronte.vercel.app
 Struktur:
 - `database.sql`  : struktur tabel (mst_tim, pegawai, trx_tim_peg)
 - `backend/`      : API PHP 8.3 + Eloquent (`index.php` API, `db.php` koneksi + model, `seed.php` seeder, `.env` kredensial)
@@ -24,3 +24,6 @@ Struktur:
    Buka http://localhost:8080
 
 Requirement: PHP 8.3 dan Composer.
+
+## Hasil link deployment (sementara)
+https://test-laravel-handmade-vercel-fronte.vercel.app 
