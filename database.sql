@@ -1,6 +1,3 @@
--- Active: 1792044129100@@absensikaryawan-farrellom21-a495.l.aivencloud.com@21044@proctoringdb3
-use proctoringdb3;
-
 CREATE TABLE mst_tim (
   tim_id   BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
   tim_name VARCHAR(100) NOT NULL,

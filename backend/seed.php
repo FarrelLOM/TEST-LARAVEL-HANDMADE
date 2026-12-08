@@ -2,8 +2,8 @@
 require __DIR__ . '/db.php';
 
 $daftarNama = [
-    'dr. Budi Santoso', 'Ns. Siti Aminah', 'Ns. Agus Wijaya', 'dr. Dewi Lestari', 'dr. Rahmat Hidayat', 'Ns. Nur Fadilah',
-    'dr. Andi Pratama', 'Ns. Rina Marlina', 'dr. Joko Susilo', 'dr. Fitri Handayani', 'Ns. Dedi Kurniawan', 'Ns. Yuni Astuti',
+    'dr. Edward Singgih', 'Ns. Amanah Zubaedah', 'Ns. Rohman Pancawijaya', 'dr. Dewi Sartika', 'dr. Taufik Rohayat', 'Ns. Nur Amiliyah',
+    'dr. Andi Dahroni', 'Ns. Rina Beliam', 'dr. Joko Widodo', 'dr. Fitri Heryansari', 'Ns. Tatang Kurniawan', 'Ns. Yuni Mutia',
 ];
 
 if (Pegawai::count() == 0) {
